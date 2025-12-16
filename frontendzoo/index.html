@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="aquarium.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
+        <title>Systementor Akvarie</title>
+    </head>
+<body>
+    <ul>       
+        <li><a href="#activities">Kul att göra</a></li>    
+        <li><a href="#animals">Våra djur</a></li>
+        <li><a href="#location">Hitta till oss</a></li>
+        <li><a href="#newsletter">Nyhetsbrev</a></li>
+    </ul>
+
+<div class="video-container">
+    <video autoplay muted loop id="zooVideo">
+        <source src="aquarium.mp4" type="video/mp4">
+        <source src="aquarium.ogg" type="video/ogg">
+        Your browser does not support the video tag.
+    </video>
+</div>
+
+<div class="title-block">
+    <div class="title-text">
+        <h1>Systementor Akvariet</h1>
+        <p>Havet är väldigt och vackert. Men också ömtåligt. I våra akvarier utforskar du de många miljöer och arter som lever i vattnet, 
+            från grunda ålgräsängar till djupa oceaner. Samtidigt lär du dig att vara rädd om havet.</p>
+    </div>
+</div>
+
+<div id="activities">
+    <h2>Aktiviteter</h2>
+    <p>Upplev havet på nya sätt! Från att klappa våra milta rockor till att äta en oförglömlig middag under vattnet. Vi erbjuder spännande och minnesvärda aktiviteter för hela familjen.</p>
+            
+    <div class="activity-images-wrapper">
+        <div class="activity-image-one">
+            <img src="petstingrays.jpg" alt="Klappa rockor">
+            <div class="activity-image-text">
+                <span>Klappa rockor</span>
+                <p>Kom och klappa våra snälla rockor i Rockhörnan!</p>
+            </div> 
+        </div>
+        <div class="activity-image-two">
+            <img src="aquariumdinner.jpg" alt="Middag i akvariet">
+            <div class="activity-image-text-two">
+                <span>Middag i akvariet</span>
+                <p>Njut av en unik middag omgiven av havets alla vackra varelser.</p>
+            </div> 
+        </div>
+        <div class="activity-image-three">
+            <img src="aquariumdiver.jpg" alt="Panoramaruta i akvariet">
+            <div class="activity-image-text-three">
+                <span>I Svenska vatten</span>
+                <p>Genom den sexton meter långa och fyra meter höga panoramarutan kan du se hajar och fiskar som lever i havet runt den svenska västkusten.</p>
+            </div> 
+        </div>
+    </div>
+</div>
+
+<div id="animals">
+    <div class="container">
+        <h2>Vi bor i akvariet</h2>
+        <p>Våra akvarium myllrar utav liv. Här är några av djuren som lever under ytan.</p>
+    
+        <div class="carousel-container">
+        <!-- Radio buttons for carousel control -->
+        <input type="radio" name="carousel" id="slide1" checked>
+        <input type="radio" name="carousel" id="slide2">
+        <input type="radio" name="carousel" id="slide3">
+        <input type="radio" name="carousel" id="slide4">
+        
+        <!-- Arrow navigation -->
+        <div class="carousel-controls">
+            <label for="slide4" class="arrow prev" id="prev1">‹</label>
+            <label for="slide1" class="arrow prev" id="prev2">‹</label>
+            <label for="slide2" class="arrow prev" id="prev3">‹</label>
+            <label for="slide3" class="arrow prev" id="prev4">‹</label>
+            
+            <label for="slide2" class="arrow next" id="next1">›</label>
+            <label for="slide3" class="arrow next" id="next2">›</label>
+            <label for="slide4" class="arrow next" id="next3">›</label>
+            <label for="slide1" class="arrow next" id="next4">›</label>
+        </div>
+        
+        <div class="animals-images-wrapper">
+            <div class="column" id="blågylta">
+                <img src="blågylta.jpg" alt="Blågylta">
+                <div class="blågylta-text">
+                <h3>Blågylta</h3>
+                <p>Föds som hona och byter sedan kön till hane.</p>
+                </div>
+            </div>
+            <div class="column" id="epåletthaj">
+                <img src="epåletthaj.jpg" alt="Epåletthaj">
+                <div class="epåletthaj-text">
+                    <h3>Epåletthaj</h3>
+                    <p>Ofta still på botten men kan gå på land. Har en stor fläck på kroppen.</p>
+                </div>
+            </div>
+            <div class="column" id="clownfisk">
+                <img src="clownfisk.jpg" alt="Clownfisk">
+                <div class="clownfisk-text">
+                    <h3>Clownfisk</h3>
+                    <p>Lever skyddad i anemoner och hjälper dem med rengöring och försvar.</p>
+                </div>
+            </div>
+            <div class="column" id="sågfisk">
+                <img src="sågfisk.jpg" alt="Sågfisk">
+                <div class="sågfisk-text">
+                    <h3>Sågfisk</h3>
+                    <p>Visste du att sågfisken tillhör arten rockor?</p>
+                </div>
+            </div>
+            <div class="column" id="vassfenadamhaj">
+                <img src="vassfenadamhaj.jpg" alt="Vassfenad Amhaj">
+                <div class="vassfenadamhaj-text">
+                    <h3>Vassfenad Amhaj</h3>
+                    <p>Hotad art. Ligger ofta still på botten. Suger i sig byten från hålrum i rev.</p>
+                </div>
+            </div>
+            <div class="column" id="pigghaj">
+                <img src="pigghaj.jpg" alt="Pigghaj">
+                <div class="pigghaj-text">
+                    <h3>Pigghaj</h3>
+                    <p>Föder levande ungar och har varit en av världens vanligaste haj. Är idag en hotad art.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Pagination dots -->
+        <div class="carousel-dots">
+            <label for="slide1" class="dot"></label>
+            <label for="slide2" class="dot"></label>
+            <label for="slide3" class="dot"></label>
+            <label for="slide4" class="dot"></label>
+        </div>
+        </div>
+    </div>
+</div>
+
+<div id="location">
+    <div class="container">
+        <h2>Hitta till oss!</h2>
+        <p>Systementor Akvariet ligger i hjärtat av Stockholm, nära centralstationen och med goda kommunikationer från hela staden.</p>
+        <p>&#9989; Mitt i Berzelii Park</p>
+        <p>&#9989; Gångavstånd till buss och tunnelbana</p>
+        <p class="address">Hamngatan 5<br> 111 47 Stockholm</p>
+        <p class="phonenumber"><a href="tel:+070123456789">+070 123 456 789</a></p>
+        <p class="email"><a href="mailto:info@systementoraquarium.se">info@systementoraquarium.se</a></p>
+        <div id="googleMap" style="width:500px; height:300px;"></div>
+    <script>
+        function loadMap() {
+            var zooLocation = {center:new google.maps.LatLng(59.3326, 18.0749), zoom:14,
+        };
+        var map = new google.maps.Map(document.getElementById("googleMap"), zooLocation);
+        new google.maps.Marker({
+            position: new google.maps.LatLng(59.3326, 18.0749),
+            map: map,
+            title: "Systementor Akvariet"
+        });
+    }
+    </script>
+        <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCpcqEgkbO_JGWH7zz22t0hNwWTiPV-gWI&callback=loadMap"></script>
+    </div>
+</div>  
+
+<!-- <form action="action_page.php"> -->
+<div class="newsletter">
+    <h3>Anmäl dig till vårt nyhetsbrev!</h3>
+    <p>Få de senaste nyheterna om utställningar och evenemang direkt i din inkorg.</p>
+    <div id="newsletter">
+    <input type="text" placeholder="Förnamn" name="firstname" required>
+    <input type="text" placeholder="Efternamn" name="lastname" required>
+    <input type="text" placeholder="E-Post" name="email" required>
+    <label>
+        <input type="submit" value="Anmäl dig">
+    </label>
+    </div>
+</div>
+<footer id="footer">
+    <p>&copy; 2025 Systementor Akvariet</p>
+</footer>
+</body>
+</html>
+
+
